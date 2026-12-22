@@ -1,0 +1,29 @@
+{
+  "name": "teacher_student_management",
+  "version": "1.0.0",
+  "description": "a basic project for teacher student management system",
+  "homepage": "https://github.com/cvm1912/teacher-student-management#readme",
+  "bugs": {
+    "url": "https://github.com/cvm1912/teacher-student-management/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cvm1912/teacher-student-management.git"
+  },
+  "license": "ISC",
+  "author": "shivam",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "http-status-codes": "^2.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
